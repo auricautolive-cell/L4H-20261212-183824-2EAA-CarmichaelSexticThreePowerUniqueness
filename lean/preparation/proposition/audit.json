@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The exponent one is included and gives 1459. At exponent zero the candidate is the even composite 730, which fails Korselt's criterion at the prime factor five.",
+      "clause": "source-claim",
+      "conclusion": "The equivalence requires a Carmichael instance at six and forces every Carmichael instance at a positive exponent to occur at six.",
+      "definitions": "The library predicate requires a composite integer above two and the coprime-base probable-prime condition, equivalent here to Korselt's criterion.",
+      "dependencies": "The target uses natural-number exponentiation and the Carmichael predicate from Mathlib. Korselt's theorem in the same library supplies the comparison with the source definition.",
+      "hypotheses": "The coefficient is exactly the sixth power of three and the base is two. There is no hypothesis of primality on the resulting composite candidate or of a bound on its size.",
+      "nonvacuity": "At exponent six the number is 46657 with the distinct prime factors 13, 37 and 97. Each prime-minus-one value divides 46656.",
+      "quantifiers": "The universal natural-number binder ranges over all exponents, with the positive lower bound explicitly imposed.",
+      "scope_and_credit": "Randrianantenaina and Uncu pose the question for the fixed family and record the example. Tiebekabe's new reference reports a bounded scan in this family, through exponent 50 under its integer limit.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "bfd4ba8692ef1a3e6acc7d1474f94c1006b2236609d83fcaa135bc098f487693",
+  "repository": "lean4human/L4H-20261212-183824-2EAA-CarmichaelSexticThreePowerUniqueness",
+  "reviewer_operation": "site-review-KhtQC1Uig5XfM9JIYLJf3iUbodDzBc3PegV5pb6izJg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The Outlook on page seven fixes the coefficient 729 and asks whether the displayed example is unique among positive exponents. The target's universal equivalence simultaneously asserts existence at exponent six and excludes the property for every different positive exponent. Neither the upper numerical cutoff in the cited prior scan nor a variable coefficient is included in the target.",
+  "source_digest": "c8bb5dcaec5948c9d20133333e55a47aca5bf83504a794f816f965439e599fac",
+  "target_id": "proposition"
+}
