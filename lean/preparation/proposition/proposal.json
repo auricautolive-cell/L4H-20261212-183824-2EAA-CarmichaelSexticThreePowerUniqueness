@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "It is not clear if 46657 is the only one with the shape $2^{a}3^{6}+1$ in its family.",
+      "id": "source-claim",
+      "lean_fragment": "∀ n : ℕ, 1 ≤ n → (Nat.IsCarmichael (2^n * 3^6 + 1) ↔ n = 6)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-6237909d997fc691628e1c15d3e845c18ff5a135",
+  "reading": {
+    "en": {
+      "contribution": "The frozen statement includes existence and excludes every other positive exponent.",
+      "credit": "Randrianantenaina and Uncu pose the uniqueness question in the November preprint and document the positive instance.",
+      "motivation": "This asks for a classification in the fixed sextic family singled out in the outlook.",
+      "statement": "For every positive integer $n$, the integer $2^n3^6+1$ is Carmichael if and only if $n=6$.",
+      "title": "Uniqueness of the Carmichael number in the sextic power-of-three family"
+    },
+    "zh": {
+      "contribution": "Lean 命题同时包含该数的存在性与其余正整数指数的排除。",
+      "credit": "论文作者在展望中给出实例并提出唯一性问题。",
+      "motivation": "这个命题给出论文展望所列六次幂族的完整分类。",
+      "statement": "对每个正整数 $n$，整数 $2^n3^6+1$ 是 Carmichael 数当且仅当 $n=6$。",
+      "title": "三的六次幂乘二的幂加一型 Carmichael 数的唯一性"
+    }
+  },
+  "repository": "lean4human/L4H-20261212-183824-2EAA-CarmichaelSexticThreePowerUniqueness",
+  "review_scope": {
+    "boundary_cases": "The bound includes exponent one. Exponent zero is outside the family's convention and would produce an even integer.",
+    "correspondence": {
+      "conclusion": "For every positive integer $n$, the integer $2^n3^6+1$ is Carmichael if and only if $n=6$.",
+      "correspondence": "The exponent map is strictly increasing, so uniqueness of the number is equivalent to uniqueness of the exponent.",
+      "definitions": "Mathlib's Carmichael predicate has the equivalent Korselt criterion.",
+      "hypotheses": "Carmichael numbers are composite and satisfy Korselt's squarefreeness and prime-divisor conditions.",
+      "reviewer": "site-review-KhtQC1Uig5XfM9JIYLJf3iUbodDzBc3PegV5pb6izJg",
+      "scope": "All positive exponents with the factor three to the sixth power fixed.",
+      "source_statement": "It is not clear if 46657 is the only one with the shape $2^{a}3^{6}+1$ in its family."
+    },
+    "dependencies": "Mathlib Nat.IsCarmichael and the built-in natural number operations.",
+    "domains": "Natural numbers, with a positive exponent.",
+    "nonvacuity": "The exponent six is in the domain and gives the explicit Carmichael instance cited in the same paragraph.",
+    "preparer": "site-publication-6237909d997fc691628e1c15d3e845c18ff5a135",
+    "reviewer": "site-review-KhtQC1Uig5XfM9JIYLJf3iUbodDzBc3PegV5pb6izJg",
+    "source_sha256": "c8bb5dcaec5948c9d20133333e55a47aca5bf83504a794f816f965439e599fac",
+    "target_digest": "696b584589c4d5022fc9baf7306a79288d4745307216e596071789214638eb8a"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Jean Lucien Randrianantenaina",
+      "Ali K. Uncu"
+    ],
+    "locator": "Section 6, Outlook, uniqueness of the sextic example, page 7",
+    "path": "README.md",
+    "prior_credit": "Randrianantenaina and Uncu pose the uniqueness question and record the example. Tiebekabe gives a bounded computation.",
+    "revision": "6237909d997fc691628e1c15d3e845c18ff5a135",
+    "sha256": "c8bb5dcaec5948c9d20133333e55a47aca5bf83504a794f816f965439e599fac"
+  },
+  "source_digest": "c8bb5dcaec5948c9d20133333e55a47aca5bf83504a794f816f965439e599fac",
+  "sources": {
+    "README.md": {
+      "sha256": "c8bb5dcaec5948c9d20133333e55a47aca5bf83504a794f816f965439e599fac"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop := (\n∀ n : ℕ, 1 ≤ n → (Nat.IsCarmichael (2^n * 3^6 + 1) ↔ n = 6)\n)\n",
+    "state": "preparing",
+    "target_digest": "696b584589c4d5022fc9baf7306a79288d4745307216e596071789214638eb8a"
+  },
+  "target_id": "proposition"
+}
