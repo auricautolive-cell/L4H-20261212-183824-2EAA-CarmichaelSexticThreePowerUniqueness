@@ -9,5 +9,34 @@
   "harness_revision": "cf9d775bf15aa5f62dc9b0f89fcf0de95401c122",
   "repository": "lean4human/L4H-20261212-183824-2EAA-CarmichaelSexticThreePowerUniqueness",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $n$, the integer $2^n3^6+1$ is Carmichael if and only if $n=6$.",
+          "title": "Uniqueness of the Carmichael number in the sextic power-of-three family",
+          "value": "This asks for a classification in the fixed sextic family singled out in the outlook."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，整数 $2^n3^6+1$ 是 Carmichael 数当且仅当 $n=6$。",
+          "title": "三的六次幂乘二的幂加一型 Carmichael 数的唯一性",
+          "value": "这个命题给出论文展望所列六次幂族的完整分类。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Jean Lucien Randrianantenaina",
+          "Ali K. Uncu"
+        ],
+        "locator": "Section 6, Outlook, uniqueness of the sextic example, page 7",
+        "path": "README.md",
+        "prior_credit": "Randrianantenaina and Uncu pose the uniqueness question and record the example. Tiebekabe gives a bounded computation.",
+        "revision": "6237909d997fc691628e1c15d3e845c18ff5a135",
+        "sha256": "c8bb5dcaec5948c9d20133333e55a47aca5bf83504a794f816f965439e599fac"
+      },
+      "state": "preparing",
+      "target_digest": "696b584589c4d5022fc9baf7306a79288d4745307216e596071789214638eb8a"
+    }
+  }
 }
