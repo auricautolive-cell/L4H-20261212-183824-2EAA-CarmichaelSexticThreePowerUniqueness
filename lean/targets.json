@@ -24,6 +24,30 @@
           "value": "这个命题给出论文展望所列六次幂族的完整分类。"
         }
       },
+      "review": {
+        "boundary_cases": "The bound includes exponent one. Exponent zero is outside the family's convention and would produce an even integer.",
+        "correspondence": {
+          "conclusion": "For every positive integer $n$, the integer $2^n3^6+1$ is Carmichael if and only if $n=6$.",
+          "correspondence": "The exponent map is strictly increasing, so uniqueness of the number is equivalent to uniqueness of the exponent.",
+          "definitions": "Mathlib's Carmichael predicate has the equivalent Korselt criterion.",
+          "hypotheses": "Carmichael numbers are composite and satisfy Korselt's squarefreeness and prime-divisor conditions.",
+          "reviewer": "site-review-KhtQC1Uig5XfM9JIYLJf3iUbodDzBc3PegV5pb6izJg",
+          "scope": "All positive exponents with the factor three to the sixth power fixed.",
+          "source_statement": "It is not clear if 46657 is the only one with the shape $2^{a}3^{6}+1$ in its family."
+        },
+        "dependencies": "Mathlib Nat.IsCarmichael and the built-in natural number operations.",
+        "domains": "Natural numbers, with a positive exponent.",
+        "evidence": {
+          "audit_sha256": "e8eed1b48cea80f9421460b57ff8e6d06406dc4dc49f0595141e8043b5e712ca",
+          "owner_pull_request": 1,
+          "proposal_sha256": "bfd4ba8692ef1a3e6acc7d1474f94c1006b2236609d83fcaa135bc098f487693"
+        },
+        "nonvacuity": "The exponent six is in the domain and gives the explicit Carmichael instance cited in the same paragraph.",
+        "preparer": "site-publication-6237909d997fc691628e1c15d3e845c18ff5a135",
+        "reviewer": "site-review-KhtQC1Uig5XfM9JIYLJf3iUbodDzBc3PegV5pb6izJg",
+        "source_sha256": "c8bb5dcaec5948c9d20133333e55a47aca5bf83504a794f816f965439e599fac",
+        "target_digest": "696b584589c4d5022fc9baf7306a79288d4745307216e596071789214638eb8a"
+      },
       "source": {
         "authors": [
           "Jean Lucien Randrianantenaina",
@@ -35,7 +59,7 @@
         "revision": "6237909d997fc691628e1c15d3e845c18ff5a135",
         "sha256": "c8bb5dcaec5948c9d20133333e55a47aca5bf83504a794f816f965439e599fac"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "696b584589c4d5022fc9baf7306a79288d4745307216e596071789214638eb8a"
     }
   }
